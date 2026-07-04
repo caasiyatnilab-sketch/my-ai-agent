@@ -1,0 +1,3 @@
+## 2025-05-22 - Improved WorkspaceReader Error Feedback and Truncation Notice
+**Learning:** In CLI tools that read files for AI consumption, providing a visible truncation notice is crucial for both the user and the agent to understand that they are working with partial data. Additionally, separating path validation from file-reading logic ensures that specific errors like `UnicodeDecodeError` (for binary files) are not swallowed and misreported as general path errors.
+**Action:** Always use specific exception handling for I/O operations and include metadata or indicators in returned content when it has been modified or truncated for performance or safety reasons.
