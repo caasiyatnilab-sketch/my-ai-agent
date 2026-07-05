@@ -2,9 +2,17 @@
 venv/
 .venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
 
 # Node modules (in case of UI element)
 node_modules/
@@ -16,3 +24,6 @@ node_modules/
 
 # OS Files
 .DS_Store
+
+# Agent runtime data
+.agent-memory.jsonl
